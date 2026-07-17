@@ -1,0 +1,124 @@
+.notice-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.notice-container h1 {
+  text-align: center;
+  color: #1976d2;
+  margin-bottom: 25px;
+}
+
+.notice-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.notice-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #333;
+}
+
+.notice-form input,
+.notice-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.notice-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.notice-form button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #1976d2;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.notice-form button:hover {
+  background: #1565c0;
+}
+
+.notice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.notice-card {
+  background: white;
+  border-radius: 15px;
+  padding: 18px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.notice-card h3 {
+  margin: 0 0 10px;
+  color: #1976d2;
+}
+
+.notice-card p {
+  white-space: pre-wrap;
+  color: #444;
+  line-height: 1.6;
+}
+
+.notice-date {
+  margin-top: 15px;
+  color: #888;
+  font-size: 14px;
+}
+
+.notice-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.edit-btn {
+  background: #43a047;
+}
+
+.edit-btn:hover {
+  background: #2e7d32;
+}
+
+.delete-btn {
+  background: #e53935;
+}
+
+.delete-btn:hover {
+  background: #c62828;
+}
